@@ -1,0 +1,41 @@
+name: "SlopCodeMonitor AST & Supply-Chain Gate"
+description: "Deterministic AST review-friction & supply-chain import check benchmarked against 7,135 OSS repos at slopcodemonitor.ai."
+author: "Evan Mercer"
+branding:
+  icon: "shield"
+  color: "blue"
+
+inputs:
+  path:
+    description: "Directory path to scan"
+    required: false
+    default: "."
+  fail-on-score:
+    description: "Optional review-friction score threshold (0-100) to fail the check; defaults to 101 (non-blocking summary)"
+    required: false
+    default: "101"
+
+outputs:
+  score:
+    description: "Computed deterministic review-friction score (0-100)"
+    value: ${{ steps.scan.outputs.score }}
+  band:
+    description: "Review signal band (low, medium, high, critical)"
+    value: ${{ steps.scan.outputs.band }}
+  findings-count:
+    description: "Number of static review prompts detected"
+    value: ${{ steps.scan.outputs.findings-count }}
+  benchmark-url:
+    description: "Canonical SlopCodeMonitor language cohort benchmark URL"
+    value: ${{ steps.scan.outputs.benchmark-url }}
+
+runs:
+  using: "composite"
+  steps:
+    - name: Run SlopCodeMonitor Static AST Gate
+      id: scan
+      shell: bash
+      run: |
+        python3 "${{ github.action_path }}/src/scm_action.py" \
+          --path "${{ inputs.path }}" \
+          --fail-on-score "${{ inputs.fail-on-score }}"
