@@ -2,7 +2,7 @@
 
 [![SlopCodeMonitor Observatory](https://slopcodemonitor.ai/badges/astral-sh/ruff.svg)](https://slopcodemonitor.ai/)
 
-Zero-dependency composite GitHub Action that runs **deterministic static heuristics** on pull requests (control-flow nesting depth, oversized functions, silent exception swallowing, and undeclared Python imports vs `pyproject.toml` / `requirements.txt`) and contextualizes your repository's score against the **7,135-repository empirical baselines** published at [**slopcodemonitor.ai**](https://slopcodemonitor.ai/).
+Zero-dependency composite GitHub Action that runs **deterministic static heuristics** on pull requests (control-flow nesting depth, oversized functions, silent exception swallowing, and undeclared Python imports vs `pyproject.toml` / `requirements.txt`) and contextualizes your repository's score against the **7,352-repository empirical baselines** published at [**slopcodemonitor.ai**](https://slopcodemonitor.ai/).
 
 ---
 
@@ -10,11 +10,11 @@ Zero-dependency composite GitHub Action that runs **deterministic static heurist
 
 AI-assisted code generation is not inherently a software defect. The engineering bottleneck is **review throughput versus diff velocity**. Rather than relying on noisy probabilistic "AI authorship detectors," this Action surfaces deterministic review-friction hotspots straight into your `$GITHUB_STEP_SUMMARY` and compares your codebase against language-specific open-source benchmarks:
 
-- [**Python OSS Supply-Chain Benchmark (1,259 repos · Mean `13.31/100`)**](https://slopcodemonitor.ai/benchmark-language-python.html)
-- [**TypeScript OSS Benchmark (1,219 repos · Mean `2.36/100`)**](https://slopcodemonitor.ai/benchmark-language-typescript.html)
-- [**Rust OSS Benchmark (483 repos · Mean `1.71/100`)**](https://slopcodemonitor.ai/benchmark-language-rust.html)
-- [**Go OSS Benchmark (659 repos · Mean `1.40/100`)**](https://slopcodemonitor.ai/benchmark-language-go-6cc8519b91.html)
-- [**Interactive 7,135-Repo Explorer Space**](https://huggingface.co/spaces/Evan-Mercer-Dev/slopcodemonitor-explorer)
+- [**Python OSS Supply-Chain Benchmark (1,310 repos · Mean `13.34/100`)**](https://slopcodemonitor.ai/benchmark-language-python.html)
+- [**TypeScript OSS Benchmark (1,240 repos · Mean `2.34/100`)**](https://slopcodemonitor.ai/benchmark-language-typescript.html)
+- [**Rust OSS Benchmark (492 repos · Mean `1.70/100`)**](https://slopcodemonitor.ai/benchmark-language-rust.html)
+- [**Go OSS Benchmark (671 repos · Mean `1.40/100`)**](https://slopcodemonitor.ai/benchmark-language-go-6cc8519b91.html)
+- [**Interactive 7,352-Repo Explorer Space**](https://huggingface.co/spaces/Evan-Mercer-Dev/slopcodemonitor-explorer)
 
 ---
 
