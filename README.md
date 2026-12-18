@@ -56,6 +56,11 @@ jobs:
 | `findings-count` | Number of static review prompts surfaced |
 | `benchmark-url` | Canonical language cohort benchmark URL on [slopcodemonitor.ai](https://slopcodemonitor.ai/) |
 
+## Project Authorship & Governance
+
+- **SlopCodeMonitor Creator & Original Author**: [**Marco Ramilli**](https://marcoramilli.com/) ([GitHub `@marcoramilli`](https://github.com/marcoramilli))
+- **Maintainer (GitHub Action, Open Benchmark Datasets & Cohort Studies)**: **Evan Mercer** ([GitHub `@evan-mercer-dev`](https://github.com/evan-mercer-dev))
+
 ## Open Data & Methodology
 
 - **Live Observatory & README Badges**: [https://slopcodemonitor.ai/](https://slopcodemonitor.ai/)
